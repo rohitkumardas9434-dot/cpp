@@ -19,10 +19,10 @@ int main()
             low++;
             mid++;
         }
-        if (a[mid]==1){
+        else if (a[mid]==1){
             mid++;
         }
-        if (a[mid]==2)
+        else (a[mid]==2)
         {
             swap(a[mid],a[high]);
             high--;
