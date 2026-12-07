@@ -22,7 +22,7 @@ int main()
         else if (a[mid]==1){
             mid++;
         }
-        else (a[mid]==2)
+        else 
         {
             swap(a[mid],a[high]);
             high--;
