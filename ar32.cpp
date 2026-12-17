@@ -49,7 +49,7 @@ int main()
         {
             cnt22++;
         }
-        
+         
     }
     int mini=int(n/3)+1;
     if(cnt11>=mini){
